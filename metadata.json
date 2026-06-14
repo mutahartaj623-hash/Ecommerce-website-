@@ -1,0 +1,6 @@
+{
+  "name": "Aura Luxe",
+  "description": "A world-class, premium e-commerce platform featuring glassmorphism design, AI-powered luxury personal shopping recommendations, an Admin dashboard, and Supabase database integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
